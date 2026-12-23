@@ -1,0 +1,9 @@
+project: savantenvs/universal
+target: fuzz_integer
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_integer/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_integer
+    libfuzzer: true
+    timeout: 10

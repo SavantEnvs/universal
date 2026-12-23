@@ -1,0 +1,2 @@
+eval
+{"jsonrpc":"2.0","id":1,"method":"tools/call","params":{"name":"ucalc.eval","arguments":{"type":"posit32","expression":"1/3"}}}

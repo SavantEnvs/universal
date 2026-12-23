@@ -1,0 +1,2 @@
+compare
+{"id":"a","params":{"arguments":{"expression":"sqrt(2)*sqrt(2)","types":"fp32 posit32"}}}
