@@ -1,0 +1,9 @@
+project: savantenvs/universal
+target: fuzz_ucalc
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_ucalc/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_ucalc
+    libfuzzer: true
+    timeout: 10

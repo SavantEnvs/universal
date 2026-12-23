@@ -1,0 +1,9 @@
+project: savantenvs/universal
+target: fuzz_mcp
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_mcp/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_mcp
+    libfuzzer: true
+    timeout: 10
